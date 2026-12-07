@@ -1,0 +1,12 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #101018; color: #E9E7F5; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 4px; color: #fff; }
+h2 { font-size: 20px; margin: 36px 0 8px; color: #fff; }
+p, li { color: #C9C6DA; }
+a { color: #B99AFF; }
+.meta { color: #8F8CA6; font-size: 14px; margin-bottom: 32px; }
+.lang { float: right; font-size: 14px; }
+.card { background: #1C1C29; border-radius: 16px; padding: 16px 20px; margin: 16px 0; }
+nav a { display: block; background: #1C1C29; border-radius: 16px; padding: 16px 20px; margin: 12px 0; text-decoration: none; color: #fff; font-weight: 600; }
